@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir /a:*)",
+      "Bash(npm:*)",
+      "Bash(python -m uvicorn:*)",
+      "Bash(taskkill:*)",
+      "Bash(timeout 3 echo:*)",
+      "Bash(timeout 5 echo:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(wmic process where processid=5984 delete)",
+      "Bash(wmic process where processid=18008 delete)",
+      "Bash(wmic process where processid=9220 delete)",
+      "Bash(tasklist:*)",
+      "Bash(wmic process where processid=18364 delete)",
+      "Bash(wmic process:*)",
+      "Bash(wmic process where processid=23892 delete)",
+      "Bash(wmic process where processid=26072 delete)",
+      "Bash(wmic process where processid=8616 delete)",
+      "Bash(wmic process where processid=24940 delete)",
+      "Bash(wmic process where processid=25304 delete)",
+      "Bash(wmic process where processid=24308 delete)",
+      "Bash(wmic process where processid=23712 delete)",
+      "Bash(wmic process where processid=18924 delete)",
+      "Bash(wmic process where processid=2872 delete)",
+      "Bash(wmic process where processid=12740 delete)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
